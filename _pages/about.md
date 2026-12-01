@@ -16,7 +16,7 @@ redirect_from:
 Biography
 ======
 
-Dr Matthew Davison is currently a postdoctoral fellow at Aarhus University in Denmark. He gained his MMath (First Class with Honours) from the University of Edinburgh and his PhD in Statistics and Operational Research from STOR-i Centre for Doctoral Training which is based at Lancaster University in the United Kingdom.
+Dr Matthew Davison is currently a postdoctoral fellow at the Technical University of Denmark (DTU) in Copenhagen. He gained his MMath (First Class with Honours) from the University of Edinburgh and his PhD in Statistics and Operational Research from STOR-i Centre for Doctoral Training which is based at Lancaster University in the United Kingdom.
 
 His research interests lie in the overlap of operational research, computer science and mathematics. In particular, he has been drawn to various NP-hard optimisation problems such as scheduling or timetabling problems. This has led to various positions within industry taking on consulting roles as well as data science roles.
 
